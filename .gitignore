@@ -1,0 +1,59 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Virtualenvs (any common name)
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode / build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test / type-checker / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Game logs / runtime memory
+bitcoin_agent_results.jsonl
+bitcoin_agent_game.jsonl
+attempt_memory.json
+insecure_strings.json
+
+# Curated target allowlist — keep private so user-funded test addresses
+# aren't published. The repo ships a starter sample only.
+targets.json
+
+# Editor / IDE state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup / archive files
+*.bak
+*.orig
+*.tmp
+*.7z
+*.zip
+*.tar.gz

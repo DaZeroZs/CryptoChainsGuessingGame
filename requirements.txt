@@ -1,0 +1,7 @@
+boto3>=1.43
+botocore>=1.43
+requests>=2.34
+python-dotenv>=1.2
+strands-agents>=0.1
+pycryptodome>=3.23
+truststore>=0.10
